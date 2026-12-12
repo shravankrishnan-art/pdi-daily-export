@@ -119,7 +119,7 @@ BF_PREV_DAY_SIGNATURES_CONFIG = {
 NDR_WEEKLY_CONFIG = {
     "emails":          "Diossley.Rodriguez@nationaldebtrelief.com, Tyson.Wigfall@nationaldebtrelief.com",
     "cc_emails":       "mikenittoli@pacificdebt.com, liezlalmin@pacificdebt.com",
-    "campaigns":       ["NDR", "NDR2"],
+    "campaigns":       ["NDR"],
     "email_subject":   "National Debt Relief Weekly Report",
     "email_filename":  "NDR Summary Report - {date}.csv",
     "email_body":      "Hello,\n\nAttached is your automated weekly CSV data feed.\n\nBest regards,\nPacific Debt",
