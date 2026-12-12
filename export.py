@@ -105,7 +105,7 @@ VENDOR_CONFIGS = [
 
 BF_PREV_DAY_SIGNATURES_CONFIG = {
     # NOTE: Verify spelling — 'bearingfuitco.com' vs 'bearingfruitco.com'
-    "emails":                   "bryon@bearingfuitco.com",
+    "emails":                   "bryon@bearingfruitco.com",
     "campaigns":                BEARING_FRUIT_CAMPAIGNS,
     "email_subject":            "BearingFruit Previous Day Signatures Report ({target_date})",
     "email_filename":           "BearingFruit Signatures Report - {target_date}.csv",
