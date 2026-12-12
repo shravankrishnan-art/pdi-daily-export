@@ -123,6 +123,7 @@ NDR_WEEKLY_CONFIG = {
     "email_subject":   "National Debt Relief Weekly Report",
     "email_filename":  "NDR Summary Report - {date}.csv",
     "email_body":      "Hello,\n\nAttached is your automated weekly CSV data feed.\n\nBest regards,\nPacific Debt",
+    "extra_columns":   ["Credit Pull Date"],
 }
 
 MASTER_COLUMNS = [
@@ -262,6 +263,7 @@ def build_output(df):
     out["Contact ID"]        = df["ContactId"].astype(str)
     out["Stated Debt"]       = df["StatedDebt"].apply(fmt_currency)
     out["Credit Pull Debt"]  = df["CreditPullDebt"].apply(fmt_currency)
+    out["Credit Pull Date"]  = df.get("CreditPullDate", pd.Series("", index=df.index)).apply(fmt_date)
     out["EnrolledDebt"]      = df["EnrolledDebt"].apply(fmt_currency)
     out["City"]              = df["City"].fillna("")
     out["State"]             = df["State"].fillna("")
